@@ -1,1 +1,1 @@
-Welcome to the seflaks.github.io wiki!
+Создана одна страничка по сокращениям для команд git (В меню справа). 
